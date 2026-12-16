@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1037402948311",
+    "project_id": "aura-11dd2",
+    "storage_bucket": "aura-11dd2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1037402948311:android:32928c3ae2dc5517ee2692",
+        "android_client_info": {
+          "package_name": "com.example.aura"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq6dvg6LpM7ZrVhIi4U9F0x3g_p9grvEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
